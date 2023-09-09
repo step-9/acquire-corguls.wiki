@@ -1,5 +1,18 @@
 # Mockups
 
+# Home Page
+
+![home-page](images/mockups/Home-page.png)
+
+# Room Page
+
+![filled-waiting](images/mockups/game-started.png)
+![filled-waiting](images/mockups/filled-waiting.png)
+![one waiting](images/mockups/one-waiting.png)
+![two waiting](images/mockups/two-waiting.png)
+
+## Game Page
+
 ![Bittu-screen-1](images/mockups/Bittu-screen-1.png)
 ![Bittu-screen-2](images/mockups/Bittu-screen-2.png)
 ![Bittu-screen-3](images/mockups/Bittu-screen-3.png)
