@@ -6,10 +6,10 @@
 
 # Room Page
 
-![filled-waiting](images/mockup/game-started.png)
-![filled-waiting](images/mockup/filled-waiting.png)
 ![one waiting](images/mockup/one-waiting.png)
 ![two waiting](images/mockup/two-waiting.png)
+![filled waiting](images/mockup/filled-waiting.png)
+![game started](images/mockup/game-started.png)
 
 ## Game Page
 
