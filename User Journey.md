@@ -8,18 +8,18 @@
 
 ## Main Flow
 
-![Main flow](images/user-journeys/user-journey-basic-journey.jpg)
+![Main flow](images/user-journey/user-journey-basic-journey.jpg)
 
 ## Tile Consolidation
 
-![Tile consolidation](images/user-journeys/user-journey-tile-consolidation.jpg)
+![Tile consolidation](images/user-journey/user-journey-tile-consolidation.jpg)
 
 ## Reconcile
 
-![Reconcile](images/user-journeys/user-journey-reconcile.jpg)
+![Reconcile](images/user-journey/user-journey-reconcile.jpg)
 
 ## Calculate Earning
 
-![calculate-earning](images/user-journeys/user-journey-calculate-earning.jpg)
+![calculate-earning](images/user-journey/user-journey-calculate-earning.jpg)
 
 [Go To Top](#user-journey)
