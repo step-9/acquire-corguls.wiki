@@ -13,6 +13,21 @@
 
 ## Game Page
 
+### Board
+
+![Board](images/mockup/Board.png)
+
+### Market
+
+![Market](images/mockup/Market.png)
+
+### Account
+
+![Account](images/mockup/account.png)
+
+### Full Page
+
+![Full Page](images/mockup/final.png)
 ![Bittu-screen-1](images/mockup/Bittu-screen-1.png)
 ![Bittu-screen-2](images/mockup/Bittu-screen-2.png)
 ![Bittu-screen-3](images/mockup/Bittu-screen-3.png)
