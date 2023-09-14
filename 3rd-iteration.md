@@ -94,4 +94,12 @@ I want to **buy stocks** of any active corporation
 
 So that I can increase my portfolio.
 
-## Total stories: 11
+### Load a game
+
+As a taster
+
+I want to load game in a specific state.
+
+So that i can play from there.
+
+## Total stories: 12
