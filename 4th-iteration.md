@@ -93,5 +93,3 @@ As a player
 I want to exchange unplayable tiles
 
 So that I can utilize my all six tiles
-
-<!-- ### enhance tile distribution -->

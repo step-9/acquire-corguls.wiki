@@ -44,3 +44,8 @@
 ![Bittu-screen-14](images/mockup/Bittu-screen-14.png)
 ![Bittu-screen-15](images/mockup/Bittu-screen-15.png)
 ![Bittu-screen-16](images/mockup/Bittu-screen-16.png)
+
+### Activity Bar
+
+![New Activity Bar](images/mockup/new-activity-bar.jpg)
+![Activity Bar(Merge Mode)](images/mockup/new-activity-bar.jpg)
